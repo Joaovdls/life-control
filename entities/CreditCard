@@ -1,0 +1,42 @@
+{
+  "name": "CreditCard",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome"
+    },
+    "limit": {
+      "type": "number",
+      "minimum": 0,
+      "title": "Limite"
+    },
+    "current_bill": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "title": "Fatura Atual"
+    },
+    "due_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 31,
+      "title": "Dia de Vencimento"
+    },
+    "closing_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 31,
+      "title": "Dia de Fechamento"
+    },
+    "color": {
+      "type": "string",
+      "title": "Cor"
+    }
+  },
+  "required": [
+    "name",
+    "limit",
+    "due_day"
+  ]
+}

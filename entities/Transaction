@@ -1,0 +1,38 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "entrada",
+        "saida"
+      ],
+      "title": "Tipo"
+    },
+    "amount": {
+      "type": "number",
+      "minimum": 0,
+      "title": "Valor"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categoria"
+    },
+    "description": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data"
+    }
+  },
+  "required": [
+    "type",
+    "amount",
+    "category",
+    "date"
+  ]
+}

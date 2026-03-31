@@ -1,0 +1,40 @@
+{
+  "name": "FixedBill",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome"
+    },
+    "amount": {
+      "type": "number",
+      "minimum": 0,
+      "title": "Valor"
+    },
+    "due_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 31,
+      "title": "Dia de Vencimento"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categoria"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "title": "Ativa"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es"
+    }
+  },
+  "required": [
+    "name",
+    "amount",
+    "due_day",
+    "category"
+  ]
+}

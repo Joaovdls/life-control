@@ -1,0 +1,31 @@
+{
+  "name": "Goal",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo"
+    },
+    "target": {
+      "type": "number",
+      "minimum": 0,
+      "title": "Valor Alvo"
+    },
+    "current": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "title": "Valor Atual"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date",
+      "title": "Prazo"
+    }
+  },
+  "required": [
+    "title",
+    "target",
+    "deadline"
+  ]
+}
